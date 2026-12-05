@@ -2,7 +2,7 @@
 **Candidate Name:** Swastik Mishra  
 **Institution & Roll Identifier:** VIT Bhopal | 23BCE11357  
 **GitHub Repository Link:** https://github.com/NCG77/yubi-bond-engine  
-**Target Commit Hash:** PENDING_COMMIT_HASH
+**Target Commit Hash:** c6cfa01df97b1f2ce4be8d9519bc42f420ea4245
 
 ---
 
