@@ -1,0 +1,55 @@
+[build-system]
+requires = ["setuptools==65.5.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "yubi-bond-engine"
+version = "1.0.0"
+description = "Deterministic, high-throughput bond pricing, term-sheet scheduling, lattice option valuation, and price-elasticity engine."
+readme = "README.md"
+requires-python = "==3.11.5"
+dependencies = [
+    "numpy==2.4.6",
+    "scipy==1.17.1",
+    "pydantic==2.13.4",
+    "pydantic_core==2.46.4",
+    "annotated-types==0.7.0",
+    "typing_extensions==4.15.0",
+    "typing-inspection==0.4.2",
+    "fastapi==0.104.1",
+    "starlette==0.27.0",
+    "anyio==3.7.1",
+    "idna==3.15",
+    "sniffio==1.3.1",
+    "uvicorn==0.24.0",
+    "click==8.4.0",
+    "h11==0.16.0",
+    "psutil==7.2.2",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest==9.1.1",
+    "httpx==0.28.1",
+    "httpcore==1.0.9",
+    "certifi==2026.5.20",
+    "iniconfig==2.3.0",
+    "packaging==26.3",
+    "pluggy==1.6.0",
+    "colorama==0.4.6",
+    "Pygments==2.21.0",
+]
+
+[project.scripts]
+yubi-bond-engine = "bond_engine.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-v --tb=short"
